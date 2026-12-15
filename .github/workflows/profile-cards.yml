@@ -11,6 +11,9 @@ on:
       - "package.json"
 permissions:
   contents: write
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   build-profile:
     runs-on: ubuntu-latest
