@@ -1,18 +1,33 @@
-# 💫 About Me:
-B.Tech AI student passionate about **DSA, Java Full Stack Development, and AI/ML**. Currently building projects, solving coding problems, and improving my software development skills.<br>
+<!-- AUTO-GENERATED PROFILE README: edit profile/config.json and run npm run profile:build -->
+<p align="center"><img src="./profile/assets/ajay.webp" width="88" height="88" alt="Ajay portrait"></p>
+<p align="center"><img src="./profile/generated/header-dark.svg" width="100%" alt="Ajay profile header"></p>
+<p align="center"><a href="https://github.com/vasalaajay36">GitHub</a> · <a href="https://vasalaajay.vercel.app">Portfolio</a> · <a href="https://linkedin.com/in/vasala-ajay">LinkedIn</a> · <a href="mailto:vasalaajay36@gmail.com">Email</a></p>
 
+## About
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vasala-ajay) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vasalaajay36@gmail.com) 
+Building intelligent software, Java full-stack systems, and algorithmic solutions. I am pursuing B.Tech in Artificial Intelligence at **Anurag University**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vasalaajay36&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vasalaajay36&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vasalaajay36&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Currently focused on:** Data Structures & Algorithms · Java Full Stack · Artificial Intelligence & ML.
+
+## Technology stack
+
+<p align="center"><img src="./profile/generated/stack-dark.svg" width="100%" alt="Technology stack"></p>
+
+## GitHub statistics
+
+<p align="center"><img src="./profile/generated/stats-dark.svg" width="100%" alt="GitHub statistics"></p>
+<p align="center"><img src="./profile/generated/languages-dark.svg" width="100%" alt="Programming language distribution"></p>
+<p align="center"><img src="./profile/generated/streak-dark.svg" width="100%" alt="Contribution streak"></p>
+<p align="center"><img src="./profile/generated/contributions-dark.svg" width="100%" alt="Contribution activity"></p>
+
+## Featured projects
+
+<p align="center"><img src="./profile/generated/projects-dark.svg" width="100%" alt="Selected projects"></p>
+
+- **[StudySync](https://github.com/vasalaajay36/studysync)** — Study planning and productivity platform.
+- **[CryptoWallet](https://github.com/vasalaajay36/digital-wallet-management-system)** — Digital wallet management system.
+- **[Portfolio](https://vasalaajay.vercel.app)** — Personal portfolio and project showcase.
+- **[House Price Prediction](https://github.com/vasalaajay36/house_price_prediction)** — Machine-learning project for price estimation.
 
 ---
-[![](https://komarev.com/ghpvc/?username=vasalaajay36&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center"><sub>Built with curiosity, consistency, and code · Updated automatically by GitHub Actions</sub></p>
