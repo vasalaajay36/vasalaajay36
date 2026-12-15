@@ -1,0 +1,18 @@
+{
+  "name": "ajay-github-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "profile:fetch": "node profile/fetch.mjs",
+    "profile:render": "node profile/render.mjs",
+    "profile:build": "npm run profile:fetch && npm run profile:render"
+  },
+  "dependencies": {
+    "sharp": "^0.34.3",
+    "simple-icons": "^15.15.0",
+    "subset-font": "^2.4.0"
+  }
+}
