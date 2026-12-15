@@ -1,0 +1,64 @@
+{
+  "name": "Ajay",
+  "username": "vasalaajay36",
+  "headline": "B.Tech AI Student · Software Developer",
+  "university": "Anurag University",
+  "location": "Hyderabad, India",
+  "bio": "Building intelligent software, Java full-stack systems, and algorithmic solutions.",
+  "focus": [
+    "Data Structures & Algorithms",
+    "Java Full Stack",
+    "Artificial Intelligence & ML"
+  ],
+  "stack": [
+    "Python",
+    "Java",
+    "Spring Boot",
+    "JavaScript",
+    "React",
+    "HTML5",
+    "CSS3",
+    "PostgreSQL",
+    "MySQL",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "StudySync",
+      "description": "Study planning and productivity platform.",
+      "url": "https://github.com/vasalaajay36/studysync"
+    },
+    {
+      "name": "CryptoWallet",
+      "description": "Digital wallet management system.",
+      "url": "https://github.com/vasalaajay36/digital-wallet-management-system"
+    },
+    {
+      "name": "Portfolio",
+      "description": "Personal portfolio and project showcase.",
+      "url": "https://vasalaajay.vercel.app"
+    },
+    {
+      "name": "House Price Prediction",
+      "description": "Machine-learning project for price estimation.",
+      "url": "https://github.com/vasalaajay36/house_price_prediction"
+    }
+  ],
+  "links": {
+    "github": "https://github.com/vasalaajay36",
+    "portfolio": "https://vasalaajay.vercel.app",
+    "linkedin": "https://linkedin.com/in/vasala-ajay",
+    "email": "mailto:vasalaajay36@gmail.com"
+  },
+  "theme": {
+    "background": "#0b1020",
+    "surface": "#121a2b",
+    "surface2": "#182338",
+    "text": "#edf2ff",
+    "muted": "#9aa9c2",
+    "accent": "#67e8f9",
+    "accent2": "#a78bfa",
+    "border": "#26344d"
+  }
+}

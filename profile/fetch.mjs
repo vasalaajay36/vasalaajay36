@@ -1,0 +1,10 @@
+import {readFile,mkdir,writeFile} from "node:fs/promises";
+const config=JSON.parse(await readFile(new URL("./config.json",import.meta.url),"utf8"));
+const token=process.env.GITHUB_TOKEN;if(!token)throw new Error("GITHUB_TOKEN is required.");
+const query=`query($login:String!){user(login:$login){name login bio followers{totalCount} repositories(privacy:PUBLIC,ownerAffiliations:OWNER,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name stargazerCount forkCount url isPrivate languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}`;
+const r=await fetch("https://api.github.com/graphql",{method:"POST",headers:{Authorization:`Bearer ${token}`,"Content-Type":"application/json","User-Agent":"ajay-github-profile-builder"},body:JSON.stringify({query,variables:{login:config.username}})});
+if(!r.ok)throw new Error(`GitHub API ${r.status}: ${await r.text()}`);const p=await r.json();if(p.errors?.length)throw new Error(p.errors.map(x=>x.message).join("; "));
+const u=p.data?.user;if(!u)throw new Error("GitHub user not found.");const repos=u.repositories.nodes.filter(x=>!x.isPrivate),langs=new Map();
+for(const repo of repos)for(const edge of repo.languages.edges){const v=langs.get(edge.node.name)||{name:edge.node.name,color:edge.node.color,size:0};v.size+=edge.size;langs.set(edge.node.name,v);}
+const stats={fetchedAt:new Date().toISOString(),username:u.login,name:u.name||config.name,bio:u.bio||config.bio,followers:u.followers.totalCount,publicRepos:u.repositories.totalCount,totalStars:repos.reduce((a,b)=>a+b.stargazerCount,0),totalContributions:u.contributionsCollection.contributionCalendar.totalContributions,contributionWeeks:u.contributionsCollection.contributionCalendar.weeks,languages:[...langs.values()].sort((a,b)=>b.size-a.size).slice(0,6)};
+await mkdir(new URL("./generated/",import.meta.url),{recursive:true});await writeFile(new URL("./generated/stats.json",import.meta.url),JSON.stringify(stats,null,2)+"\n");console.log("GitHub public profile data fetched.");
