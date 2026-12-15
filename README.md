@@ -1,5 +1,4 @@
 <!-- AUTO-GENERATED PROFILE README: edit profile/config.json and run npm run profile:build -->
-<p align="center"><img src="./profile/assets/ajay.webp" width="88" height="88" alt="Ajay portrait"></p>
 <p align="center"><img src="./profile/generated/header-dark.svg" width="100%" alt="Ajay profile header"></p>
 <p align="center"><a href="https://github.com/vasalaajay36">GitHub</a> · <a href="https://vasalaajay.vercel.app">Portfolio</a> · <a href="https://linkedin.com/in/vasala-ajay">LinkedIn</a> · <a href="mailto:vasalaajay36@gmail.com">Email</a></p>
 
