@@ -52,14 +52,14 @@
     "email": "mailto:vasalaajay36@gmail.com"
   },
   "theme": {
-    "background": "#0b1020",
-    "surface": "#121a2b",
-    "surface2": "#182338",
-    "text": "#edf2ff",
-    "muted": "#9aa9c2",
-    "accent": "#67e8f9",
-    "accent2": "#a78bfa",
-    "border": "#26344d"
+    "background": "#090707",
+    "surface": "#100909",
+    "surface2": "#1b0b0d",
+    "text": "#ffe7e7",
+    "muted": "#c69b9b",
+    "accent": "#ff3038",
+    "accent2": "#b91c2c",
+    "border": "#482024"
   },
   "workflowRefreshRequestedAt": "2026-12-15T15:13:00Z"
 }
