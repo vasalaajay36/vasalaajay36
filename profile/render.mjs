@@ -28,5 +28,5 @@ const readme=[
 '<table><tr><td>'+cell("links")+'</td></tr></table>',
 '<p align="center"><sub>Built with curiosity, consistency, and code · Updated automatically by GitHub Actions</sub></p>',
 ""
-].join("\\n");
+].join("\n");
 await writeFile(path.join(d,"..","README.md"),readme);console.log("Profile cards generated.");
