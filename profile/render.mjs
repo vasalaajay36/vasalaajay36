@@ -48,3 +48,5 @@ const readme=[
 ].join("\n");
 await writeFile(path.join(d,"..","README.md"),readme);
 console.log("Crimson terminal profile generated.");
+
+// Rebuild trigger: regenerate pixel-art portrait cards from profile/assets/ajay.webp.
