@@ -8,6 +8,7 @@ on:
       - "profile/config.json"
       - "profile/fetch.mjs"
       - "profile/render.mjs"
+      - "profile/assets/**"
       - "package.json"
 permissions:
   contents: write
